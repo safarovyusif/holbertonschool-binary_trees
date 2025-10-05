@@ -21,4 +21,4 @@ binary_tree_t *binary_tree_uncle(binary_tree_t *node)
 		return (parent_parent->right);
 	else
 		return (parent_parent->left);
-}   
+}
